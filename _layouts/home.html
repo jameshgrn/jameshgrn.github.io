@@ -7,7 +7,6 @@ layout: compress
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>{{ site.author.name }} — {{ site.description | default: 'Sedimentologist and geoinformaticist' }}</title>
   {% include seo.html %}
   <link href="{% if site.atom_feed.path %}{{ site.atom_feed.path }}{% else %}{{ base_path }}/feed.xml{% endif %}" type="application/atom+xml" rel="alternate" title="{{ site.title }} Feed">
   <link rel="icon" type="image/png" href="{{ base_path }}/images/favicon.png">
