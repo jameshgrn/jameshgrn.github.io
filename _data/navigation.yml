@@ -6,6 +6,9 @@ main:
   - title: "Publications"
     url: /#publications
 
+  - title: "Coverage"
+    url: /#coverage
+
   - title: "Software"
     url: /#software
 

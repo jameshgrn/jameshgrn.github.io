@@ -1,0 +1,73 @@
+# Research coverage, newest first. Rendered by the "Research coverage" section
+# of _layouts/home.html. To add an item, add an entry here — nothing else.
+#
+#   year    year the piece ran; shown in the left meta column
+#   kind    coverage type, shown under the year (Independent, Agency, ...)
+#   outlet  who published it
+#   title   the piece's own headline, linked to `url`
+#   url     direct link to the piece
+#   lang    language code, only when the headline is not in English
+#   papers  short label for the paper(s) covered; omit for profiles
+#   links   optional secondary links, each {label, url}
+#
+# One entry per original piece. Reprints of a press release that is already
+# listed (Phys.org, EurekAlert, PreventionWeb, ...) do not get their own entry.
+
+- year: 2026
+  kind: Research highlight
+  outlet: Chinese Science Bulletin
+  title: Paradigm advancement promotes scientific insights into and predictions of river avulsion
+  url: https://doi.org/10.1360/CSB-2025-5964
+  papers: Nature 2024, GRL 2025
+
+- year: 2024
+  kind: Independent
+  outlet: Eos
+  title: New Rules for Catastrophic River Avulsion
+  url: https://eos.org/articles/new-rules-for-catastrophic-river-avulsion
+  papers: Nature 2024
+
+- year: 2024
+  kind: Profile
+  outlet: AGU Earth and Planetary Surface Processes
+  title: "Early Career Spotlight: James “Jake” Gearon"
+  url: https://connect.agu.org/epsp/spotlight/nov-2024
+
+- year: 2024
+  kind: Independent
+  outlet: Science News
+  title: What leads rivers to suddenly change course?
+  url: https://www.sciencenews.org/article/why-rivers-suddenly-change-course
+  papers: Nature 2024
+
+- year: 2024
+  kind: Agency
+  outlet: U.S. National Science Foundation
+  title: Scientists discover new way of predicting where and when rivers suddenly change course and flood
+  url: https://www.nsf.gov/news/scientists-discover-new-way-predicting-where-when-rivers
+  papers: Nature 2024
+
+- year: 2024
+  kind: Spanish-language
+  outlet: Europa Press
+  title: Cómo predecir cambios catastróficos en el curso de los ríos
+  url: https://www.europapress.es/ciencia/habitat/noticia-predecir-cambios-catastroficos-curso-rios-20240923185839.html
+  lang: es
+  papers: Nature 2024
+  links:
+    - label: IU source
+      url: https://news.iu.edu/live/news/37912-breakthrough-study-from-iu-scientists-predicts-catastr
+
+- year: 2021
+  kind: Independent
+  outlet: Current Biology
+  title: How to survive in the desert
+  url: https://doi.org/10.1016/j.cub.2021.08.061
+  papers: Landscape Ecology 2020
+
+- year: 2020
+  kind: University
+  outlet: UT Jackson School of Geosciences
+  title: "‘Big Data’ Enables First Census of Desert Shrub"
+  url: https://www.jsg.utexas.edu/news/2021/01/big-data-enables-first-census-of-desert-shrub/
+  papers: Landscape Ecology 2020
