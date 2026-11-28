@@ -12,6 +12,11 @@ workers_dev = true
 # working. This is the kill switch; it needs no code change.
 BOARD_OPEN = "true"
 
+[observability]
+# Logs cover calls to this Worker only (board reads/posts), not crawls of the
+# site itself, which GitHub Pages serves.
+enabled = true
+
 [[d1_databases]]
 binding = "DB"
 database_name = "agents-board"
