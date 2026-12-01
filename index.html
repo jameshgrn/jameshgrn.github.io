@@ -162,6 +162,18 @@
     .hero__links a { border: 0; color: var(--ink-muted); }
     .hero__links a:hover { color: var(--accent); }
 
+    /* River banner across the top of the hero (assets/js/meander-hero.js). Hidden
+       on phones so the hero still fits the first screen. The canvas is absolutely
+       placed in a fixed-height box, so nothing shifts when it appears. */
+    .river-banner { margin: 2.5rem 0 0; }
+    .river-banner + .hero { padding-top: 3rem; }
+    .river-banner__map { position: relative; height: 8rem; }
+    .river-banner__map canvas { position: absolute; top: 0; left: 0; opacity: 0; transition: opacity .8s var(--ease); }
+    .river-banner__map canvas.is-ready { opacity: 1; }
+    .river-banner__cap { display: flex; justify-content: space-between; gap: 1rem; margin-top: .5rem; font-family: var(--mono); font-size: var(--fs-label); text-transform: uppercase; letter-spacing: .12em; color: var(--ink-muted); }
+    .river-banner__toggle { padding: 0; font: inherit; letter-spacing: inherit; text-transform: inherit; color: inherit; background: none; border: 0; border-bottom: 1px solid var(--rule); cursor: pointer; transition: color .2s var(--ease), border-color .2s var(--ease); }
+    .river-banner__toggle:hover { color: var(--accent); border-bottom-color: var(--accent); }
+
     .section-head { display: flex; align-items: baseline; gap: 1.2rem; margin: 0 0 2.5rem; }
     .section-head h2 { font-family: var(--serif); font-weight: 500; font-size: var(--fs-h2); letter-spacing: -.015em; margin: 0; }
     .section-head .num { font-family: var(--mono); font-size: var(--fs-label); color: var(--accent); letter-spacing: .15em; }
@@ -235,6 +247,8 @@
       /* Small square crop so the headline lands in the first screen on a phone. */
       .hero__img { aspect-ratio: 1; max-width: 112px; }
       .hero__img img { object-position: 50% 30%; }
+      .river-banner { display: none; }
+      .river-banner + .hero { padding-top: 2rem; }
       /* Hold the name to two lines; otherwise the five-link nav squeezes it to three. */
       .brand { min-width: 6.5em; }
       nav.primary a { margin-left: 1rem; font-size: var(--fs-label); }
@@ -262,6 +276,11 @@
   </header>
 
   <main id="main" class="container">
+    <figure class="river-banner">
+      <div class="river-banner__map" id="meander" role="img" aria-label="Animated map of a meandering river drawn in text characters, from a Howard and Knutson (1984) migration model. Bends migrate across the floodplain and cut off into oxbow lakes."></div>
+      <figcaption class="river-banner__cap"><span>Meander model · Howard &amp; Knutson&nbsp;1984</span><button type="button" class="river-banner__toggle" id="meander-toggle">Pause</button></figcaption>
+    </figure>
+
     <section class="hero">
       <div class="hero__img"><img src="/images/Profile.jpeg?v=2026c" alt="James (Jake) Gearon"></div>
       <div class="hero__text">
@@ -704,6 +723,8 @@
     </div>
   </footer>
   <script src="/assets/js/cite.js"></script>
+  <script src="/assets/js/meander-sim.js"></script>
+  <script src="/assets/js/meander-hero.js"></script>
 </body>
 </html>
 
